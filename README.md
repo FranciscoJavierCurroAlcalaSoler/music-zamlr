@@ -29,6 +29,8 @@ file operations and keeps a database of your collections. The window starts
 the backend when it opens and stops it when it closes.
 
 Both parts run only on your computer. They send nothing over the network.
+[PRIVACY.md](PRIVACY.md) lists the data that the program keeps and how to
+delete it.
 
 On macOS, the same program runs from its source code, in a browser. See
 [macOS](#macos).
